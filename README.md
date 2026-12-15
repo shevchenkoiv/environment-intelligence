@@ -56,6 +56,10 @@ flowchart TD
     N --> P["Alertmanager"]
 ```
 
+## Documentation
+
+- [System Architecture](docs/architecture/system-architecture.md)
+
 ## Technology Stack
 
 | Category | Technologies |
