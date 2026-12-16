@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "source": "simulator",
+  "station": "power",
+  "device_id": "climate-01",
+  "boot_id": "97c64646-75c6-4b6f-8ca6-046e9b87978a",
+  "sequence": 0,
+  "measured_at": "2026-12-15T12:00:00Z",
+  "readings": {
+    "voltage": {
+      "value": 5,
+      "unit": "V",
+      "quality": "ok"
+    },
+    "current": {
+      "value": 0.1,
+      "unit": "A",
+      "quality": "ok"
+    },
+    "power": {
+      "value": 0.5,
+      "unit": "W",
+      "quality": "ok"
+    }
+  }
+}
