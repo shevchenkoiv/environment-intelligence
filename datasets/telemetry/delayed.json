@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "source": "simulator",
+  "station": "climate",
+  "device_id": "climate-01",
+  "boot_id": "97c64646-75c6-4b6f-8ca6-046e9b87978a",
+  "sequence": 2,
+  "measured_at": "2026-12-15T12:00:05Z",
+  "readings": {
+    "temperature": {
+      "value": 23.7,
+      "unit": "degC",
+      "quality": "ok"
+    },
+    "humidity": {
+      "value": 48.5,
+      "unit": "%",
+      "quality": "ok"
+    }
+  }
+}

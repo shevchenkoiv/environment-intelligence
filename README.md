@@ -7,7 +7,7 @@ Part of the Engineering Data Lab (EDL) project series.
 
 ## Project Status
 
-**In development — infrastructure preparation and repository setup.**
+**In development — telemetry processing and validation.**
 
 ## Overview
 
@@ -59,6 +59,7 @@ flowchart TD
 ## Documentation
 
 - [System Architecture](docs/architecture/system-architecture.md)
+- [Telemetry Contract](docs/architecture/telemetry-contract.md)
 
 ## Technology Stack
 
@@ -145,11 +146,14 @@ The project will cover:
 - [x] Verify container networking and persistent storage.
 - [x] Prepare server directories.
 - [x] Initialize local Git repository.
-- [ ] Publish GitHub repository.
+- [x] Publish GitHub repository.
 
 ### Software Development
 
-- [ ] Define telemetry data contracts.
+- [x] Define telemetry data contracts.
+- [x] Implement telemetry validation.
+- [x] Implement duplicate and conflict detection.
+- [x] Add telemetry unit tests.
 - [ ] Implement a virtual climate station.
 - [ ] Deploy MQTT broker.
 - [ ] Integrate ROS 2.

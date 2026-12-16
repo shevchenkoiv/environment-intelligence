@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "source": "simulator",
+  "station": "soil",
+  "device_id": "soil-01",
+  "boot_id": "97c64646-75c6-4b6f-8ca6-046e9b87978a",
+  "sequence": 0,
+  "measured_at": "2026-12-15T12:00:00Z",
+  "readings": {
+    "moisture_1": {
+      "value": 46,
+      "unit": "relative_pct",
+      "quality": "ok"
+    },
+    "moisture_2": {
+      "value": null,
+      "unit": "relative_pct",
+      "quality": "error"
+    }
+  }
+}
